@@ -23,3 +23,4 @@ export interface ProofGenerateParams {
     predicateValue: number;
     predicateOp: '>=' | '==' | '>';
 }
+
