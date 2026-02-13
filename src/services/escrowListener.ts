@@ -136,3 +136,4 @@ async function handleDepositedEvent(event: any, web3: Web3): Promise<void> {
     // Trigger EigenCompute TEE to transfer miles
     triggerTransfer(matchingOrder.id);
 }
+
