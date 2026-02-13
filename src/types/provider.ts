@@ -16,3 +16,4 @@ export interface ProviderConfig {
 export interface ProviderRegistry {
     [key: string]: ProviderConfig;
 }
+
